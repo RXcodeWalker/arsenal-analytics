@@ -1,33 +1,33 @@
 {
   "schemaVersion": "2.0.0",
-  "generatedAt": "2026-11-30T06:24:05.161Z",
+  "generatedAt": "2026-12-01T01:10:00.188Z",
   "season": "2026/27",
   "sourceMeta": {
     "statuses": [
       {
         "provider": "fpl",
-        "fetchedAt": "2026-11-30T06:22:37.943Z",
+        "fetchedAt": "2026-12-01T01:08:32.951Z",
         "ok": true
       },
       {
         "provider": "footballData",
-        "fetchedAt": "2026-11-30T06:22:37.943Z",
+        "fetchedAt": "2026-12-01T01:08:32.952Z",
         "ok": true
       },
       {
         "provider": "fbref",
-        "fetchedAt": "2026-11-30T06:22:37.943Z",
+        "fetchedAt": "2026-12-01T01:08:32.952Z",
         "ok": false,
         "message": "FBref fetch failed: 403 Forbidden. Set FBREF_COOKIE in your environment to an active browser session cookie to bypass Cloudflare challenge."
       },
       {
         "provider": "apiFootball",
-        "fetchedAt": "2026-11-30T06:22:37.944Z",
+        "fetchedAt": "2026-12-01T01:08:32.952Z",
         "ok": true
       },
       {
         "provider": "understat",
-        "fetchedAt": "2026-11-30T06:22:37.987Z",
+        "fetchedAt": "2026-12-01T01:08:32.994Z",
         "ok": false,
         "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
       }
@@ -200,7 +200,7 @@
         "xA": 0.61,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 102,
+        "keyPasses": 106,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -217,11 +217,11 @@
       },
       "radar": {
         "shooting": 8,
-        "passing": 85,
-        "dribbling": 53,
+        "passing": 89,
+        "dribbling": 86,
         "defending": 40,
-        "physical": 17,
-        "vision": 55
+        "physical": 70,
+        "vision": 70
       },
       "form": []
     },
@@ -242,7 +242,7 @@
         "xA": 0.02,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 13,
+        "keyPasses": 15,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -259,11 +259,11 @@
       },
       "radar": {
         "shooting": 0,
-        "passing": 11,
-        "dribbling": 20,
+        "passing": 12,
+        "dribbling": 27,
         "defending": 40,
-        "physical": 3,
-        "vision": 12
+        "physical": 7,
+        "vision": 16
       },
       "form": []
     },
@@ -284,7 +284,7 @@
         "xA": 1.05,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 116,
+        "keyPasses": 127,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -301,11 +301,11 @@
       },
       "radar": {
         "shooting": 11,
-        "passing": 97,
+        "passing": 100,
         "dribbling": 100,
         "defending": 40,
-        "physical": 92,
-        "vision": 97
+        "physical": 95,
+        "vision": 100
       },
       "form": []
     },
@@ -381,7 +381,7 @@
         "xA": 0.35,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 63,
+        "keyPasses": 66,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -398,11 +398,11 @@
       },
       "radar": {
         "shooting": 9,
-        "passing": 53,
-        "dribbling": 40,
+        "passing": 55,
+        "dribbling": 42,
         "defending": 40,
-        "physical": 45,
-        "vision": 37
+        "physical": 47,
+        "vision": 39
       },
       "form": []
     },
@@ -423,7 +423,7 @@
         "xA": 2.96,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 388,
+        "keyPasses": 390,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -533,7 +533,7 @@
         "xA": 0.67,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 67,
+        "keyPasses": 83,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -550,11 +550,11 @@
       },
       "radar": {
         "shooting": 1,
-        "passing": 56,
-        "dribbling": 34,
+        "passing": 69,
+        "dribbling": 41,
         "defending": 40,
         "physical": 21,
-        "vision": 36
+        "vision": 44
       },
       "form": []
     },
@@ -575,7 +575,7 @@
         "xA": 0.78,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 106,
+        "keyPasses": 111,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -592,11 +592,11 @@
       },
       "radar": {
         "shooting": 38,
-        "passing": 89,
+        "passing": 93,
         "dribbling": 100,
         "defending": 40,
         "physical": 100,
-        "vision": 88
+        "vision": 100
       },
       "form": []
     },
@@ -617,7 +617,7 @@
         "xA": 0.5,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 86,
+        "keyPasses": 97,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -634,11 +634,11 @@
       },
       "radar": {
         "shooting": 3,
-        "passing": 71,
-        "dribbling": 24,
+        "passing": 81,
+        "dribbling": 32,
         "defending": 40,
-        "physical": 26,
-        "vision": 38
+        "physical": 33,
+        "vision": 45
       },
       "form": []
     },
@@ -701,7 +701,7 @@
         "xA": 1.09,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 146,
+        "keyPasses": 178,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -719,10 +719,10 @@
       "radar": {
         "shooting": 2,
         "passing": 100,
-        "dribbling": 63,
+        "dribbling": 71,
         "defending": 40,
-        "physical": 87,
-        "vision": 74
+        "physical": 93,
+        "vision": 88
       },
       "form": []
     },
@@ -743,7 +743,7 @@
         "xA": 1.88,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 252,
+        "keyPasses": 284,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -785,7 +785,7 @@
         "xA": 0.1,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 16,
+        "keyPasses": 17,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -802,10 +802,10 @@
       },
       "radar": {
         "shooting": 0,
-        "passing": 13,
+        "passing": 14,
         "dribbling": 2,
         "defending": 40,
-        "physical": 0,
+        "physical": 1,
         "vision": 6
       },
       "form": []
@@ -861,7 +861,7 @@
         "dribbling": 100,
         "defending": 40,
         "physical": 0,
-        "vision": 68
+        "vision": 77
       },
       "form": []
     },
@@ -924,7 +924,7 @@
         "xA": 0.29,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 49,
+        "keyPasses": 52,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -941,7 +941,7 @@
       },
       "radar": {
         "shooting": 12,
-        "passing": 41,
+        "passing": 43,
         "dribbling": 100,
         "defending": 40,
         "physical": 100,
@@ -1008,7 +1008,7 @@
         "xA": 0.63,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 18,
+        "keyPasses": 29,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -1025,11 +1025,11 @@
       },
       "radar": {
         "shooting": 3,
-        "passing": 15,
-        "dribbling": 26,
+        "passing": 25,
+        "dribbling": 41,
         "defending": 40,
-        "physical": 49,
-        "vision": 16
+        "physical": 51,
+        "vision": 26
       },
       "form": []
     },
@@ -1302,7 +1302,7 @@
         "xA": 0.06,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 31,
+        "keyPasses": 32,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -1319,11 +1319,11 @@
       },
       "radar": {
         "shooting": 9,
-        "passing": 26,
+        "passing": 27,
         "dribbling": 100,
         "defending": 40,
         "physical": 45,
-        "vision": 79
+        "vision": 85
       },
       "form": []
     },
@@ -1344,7 +1344,7 @@
         "xA": 0.52,
         "shots": 0,
         "shotsOnTarget": 0,
-        "keyPasses": 71,
+        "keyPasses": 102,
         "progressivePasses": 0,
         "progressiveCarries": 0,
         "dribbles": 0,
@@ -1361,11 +1361,11 @@
       },
       "radar": {
         "shooting": 15,
-        "passing": 59,
+        "passing": 85,
         "dribbling": 100,
         "defending": 40,
-        "physical": 37,
-        "vision": 65
+        "physical": 42,
+        "vision": 82
       },
       "form": []
     }
