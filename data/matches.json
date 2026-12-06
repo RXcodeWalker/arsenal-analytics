@@ -1,49 +1,49 @@
 {
   "schemaVersion": "2.0.0",
-  "generatedAt": "2026-12-06T05:58:08.588Z",
+  "generatedAt": "2026-12-06T19:54:49.700Z",
   "season": "2026/27",
   "sourceMeta": {
     "statuses": [
       {
         "provider": "fpl",
-        "fetchedAt": "2026-12-06T05:56:41.213Z",
+        "fetchedAt": "2026-12-06T19:53:22.297Z",
         "ok": true
       },
       {
         "provider": "footballData",
-        "fetchedAt": "2026-12-06T05:56:41.213Z",
+        "fetchedAt": "2026-12-06T19:53:22.297Z",
         "ok": true
       },
       {
         "provider": "fbref",
-        "fetchedAt": "2026-12-06T05:56:41.213Z",
+        "fetchedAt": "2026-12-06T19:53:22.298Z",
         "ok": false,
         "message": "FBref fetch failed: 403 Forbidden. Set FBREF_COOKIE in your environment to an active browser session cookie to bypass Cloudflare challenge."
       },
       {
         "provider": "apiFootball",
-        "fetchedAt": "2026-12-06T05:56:41.213Z",
+        "fetchedAt": "2026-12-06T19:53:22.298Z",
         "ok": true
       },
       {
         "provider": "understat",
-        "fetchedAt": "2026-12-06T05:56:41.258Z",
+        "fetchedAt": "2026-12-06T19:53:22.333Z",
         "ok": false,
         "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
       }
     ]
   },
   "seasonStats": {
-    "played": 13,
+    "played": 14,
     "won": 9,
-    "drawn": 3,
+    "drawn": 4,
     "lost": 1,
-    "goalsFor": 20,
-    "goalsAgainst": 10,
-    "points": 30,
+    "goalsFor": 21,
+    "goalsAgainst": 11,
+    "points": 31,
     "position": 1,
     "cleanSheets": 9,
-    "xGFor": 22.59,
+    "xGFor": 23.54,
     "xGAgainst": 0,
     "avgPossession": 0,
     "ppda": 0,
@@ -63,6 +63,7 @@
       "W",
       "W",
       "W",
+      "D",
       "D",
       "D",
       "D",
@@ -101,12 +102,30 @@
         "month": "Dec",
         "xGFor": 0,
         "xGAgainst": 0,
-        "goalsFor": 1,
-        "goalsAgainst": 1
+        "goalsFor": 2,
+        "goalsAgainst": 2
       }
     ]
   },
   "matches": [
+    {
+      "id": 560672,
+      "date": "2026-12-06",
+      "kickoffUtc": "2026-12-06T16:30:00Z",
+      "competition": "Premier League",
+      "matchweek": 14,
+      "venue": "Tottenham Hotspur",
+      "homeTeam": "Tottenham",
+      "awayTeam": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 1,
+      "resultFromArsenalView": "D",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
     {
       "id": 560667,
       "date": "2026-12-02",
