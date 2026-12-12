@@ -1,33 +1,33 @@
 {
   "schemaVersion": "2.0.0",
-  "generatedAt": "2026-12-11T05:22:27.856Z",
+  "generatedAt": "2026-12-12T05:11:41.099Z",
   "season": "2026/27",
   "sourceMeta": {
     "statuses": [
       {
         "provider": "fpl",
-        "fetchedAt": "2026-12-11T05:21:00.367Z",
+        "fetchedAt": "2026-12-12T05:10:13.809Z",
         "ok": true
       },
       {
         "provider": "footballData",
-        "fetchedAt": "2026-12-11T05:21:00.368Z",
+        "fetchedAt": "2026-12-12T05:10:13.810Z",
         "ok": true
       },
       {
         "provider": "fbref",
-        "fetchedAt": "2026-12-11T05:21:00.368Z",
+        "fetchedAt": "2026-12-12T05:10:13.810Z",
         "ok": false,
         "message": "FBref fetch failed: 403 Forbidden. Set FBREF_COOKIE in your environment to an active browser session cookie to bypass Cloudflare challenge."
       },
       {
         "provider": "apiFootball",
-        "fetchedAt": "2026-12-11T05:21:00.368Z",
+        "fetchedAt": "2026-12-12T05:10:13.810Z",
         "ok": true
       },
       {
         "provider": "understat",
-        "fetchedAt": "2026-12-11T05:21:00.424Z",
+        "fetchedAt": "2026-12-12T05:10:13.849Z",
         "ok": false,
         "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
       }
