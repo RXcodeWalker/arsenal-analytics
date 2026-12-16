@@ -33,7 +33,7 @@
     <li><a href="contact.html" class="nav-link">Contact</a></li>
   </ul>
   <div class="nav-actions">
-    <span class="nav-badge">NA</span>
+    <span class="nav-badge" hidden></span>
     <button class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
   </div>
 </nav>
@@ -64,7 +64,7 @@
         <span style="font-size:1.4rem;">🔍</span>
         <div>
           <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:2px;color:var(--red);text-transform:uppercase;">Current Window</div>
-          <div style="font-size:14px;color:var(--text-secondary);margin-top:2px;"><span id="targets-count-label">NA</span> transfer targets scouted · Data-driven profiling · Arsenal system fit analysis</div>
+          <div style="font-size:14px;color:var(--text-secondary);margin-top:2px;"><span id="targets-count-label">—</span> transfer targets scouted · Data-driven profiling · Arsenal system fit analysis</div>
         </div>
       </div>
       <div style="display:flex;gap:8px;" id="window-targets">
@@ -150,7 +150,7 @@
     <div class="chart-wrapper" style="margin-bottom:32px;">
       <div class="chart-header">
         <span class="card-title">Statistical Face-Off</span>
-        <span class="badge badge-gray">NA</span>
+        <span class="badge badge-gray">—</span>
       </div>
       <div class="card-body" id="stats-faceoff" style="padding:24px;"></div>
     </div>
@@ -209,18 +209,18 @@ let allTargets = [];    // transfer targets
 let playerA = null;
 let playerB = null;
 
-function displayText(value, fallback = "N/A") {
+function displayText(value, fallback = "—") {
   const text = String(value || "").trim();
   if (!text || text.toLowerCase() === "unknown") return fallback;
   return text;
 }
 
 function displayNumber(value) {
-  return Number.isInteger(value) && value > 0 ? String(value) : "NA";
+  return Number.isInteger(value) && value > 0 ? String(value) : "";
 }
 
 function displayAge(value) {
-  return Number.isInteger(value) && value > 0 ? String(value) : "NA";
+  return Number.isInteger(value) && value > 0 ? String(value) : "";
 }
 
 const scoutingNotes = {};
@@ -235,7 +235,7 @@ async function loadData() {
   if (shotData?.transferTargets) {
     allTargets = shotData.transferTargets;
   }
-  document.getElementById('targets-count-label').textContent = String(allTargets.length || 'NA');
+  document.getElementById('targets-count-label').textContent = String(allTargets.length || '—');
 
   const combined = [...allPlayers, ...allTargets];
   renderSelectors(combined);
@@ -459,7 +459,7 @@ function renderFaceoff() {
     { label: 'Key Passes', a: sA.keyPasses, b: sB.keyPasses, format: v => v },
     { label: 'Prog. Passes', a: sA.progressivePasses, b: sB.progressivePasses, format: v => v },
     { label: 'Dribbles', a: sA.dribbles, b: sB.dribbles, format: v => v },
-    { label: 'Dribble Success', a: sA.dribbles > 0 ? Math.round(sA.dribbleSuccess/sA.dribbles*100) : null, b: sB.dribbles > 0 ? Math.round(sB.dribbleSuccess/sB.dribbles*100) : null, format: v => (v == null ? 'NA' : v+'%') },
+    { label: 'Dribble Success', a: sA.dribbles > 0 ? Math.round(sA.dribbleSuccess/sA.dribbles*100) : null, b: sB.dribbles > 0 ? Math.round(sB.dribbleSuccess/sB.dribbles*100) : null, format: v => (v == null ? '—' : v+'%') },
     { label: 'Pressures', a: sA.pressures, b: sB.pressures, format: v => v },
     { label: 'Pass Accuracy', a: sA.passAccuracy, b: sB.passAccuracy, format: v => parseFloat(v).toFixed(1)+'%' },
   ];
@@ -532,8 +532,8 @@ function renderFaceoff() {
 function renderScoutReports() {
   const renderReport = (player, side) => {
     const notes = player?.scouting || scoutingNotes[player.id] || {
-      strengths: ['NA'], concerns: ['NA'],
-      fitScore: null, verdict: 'NA', tag: 'NA'
+      strengths: ['—'], concerns: ['—'],
+      fitScore: null, verdict: '—', tag: '—'
     };
     const color = side === 'left' ? 'var(--red)' : '#4A6CF7';
     const badgeClass = side === 'left' ? 'badge-red' : 'badge-blue';
@@ -545,7 +545,7 @@ function renderScoutReports() {
       <div style="margin-bottom:20px;">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
           <span style="font-size:12px;color:var(--text-secondary);">Arsenal System Fit</span>
-          <span style="font-family:var(--font-mono);font-size:14px;font-weight:700;color:${color};">${notes.fitScore == null ? 'NA' : `${notes.fitScore}/100`}</span>
+          <span style="font-family:var(--font-mono);font-size:14px;font-weight:700;color:${color};">${notes.fitScore == null ? '—' : `${notes.fitScore}/100`}</span>
         </div>
         <div class="progress-bar">
           <div class="progress-fill" style="width:${notes.fitScore == null ? 0 : notes.fitScore}%;background:${color};"></div>
@@ -555,7 +555,7 @@ function renderScoutReports() {
       <!-- Strengths -->
       <div style="margin-bottom:16px;">
         <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:2px;color:#4ADE80;text-transform:uppercase;margin-bottom:8px;">Strengths</div>
-        ${(notes.strengths || ['NA']).map(s => `
+        ${(notes.strengths || ['—']).map(s => `
           <div style="display:flex;align-items:flex-start;gap:8px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,0.03);">
             <span style="color:#4ADE80;flex-shrink:0;margin-top:1px;">+</span>
             <span style="font-size:12px;color:var(--text-secondary);">${s}</span>
@@ -566,7 +566,7 @@ function renderScoutReports() {
       <!-- Concerns -->
       <div style="margin-bottom:16px;">
         <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin-bottom:8px;">Concerns</div>
-        ${(notes.concerns || ['NA']).map(c => `
+        ${(notes.concerns || ['—']).map(c => `
           <div style="display:flex;align-items:flex-start;gap:8px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,0.03);">
             <span style="color:var(--gold);flex-shrink:0;margin-top:1px;">△</span>
             <span style="font-size:12px;color:var(--text-secondary);">${c}</span>
@@ -576,8 +576,8 @@ function renderScoutReports() {
 
       <!-- Verdict -->
       <div class="callout gold" style="margin:0;">
-        <div class="callout-title">Scout Verdict · <span class="badge badge-gold" style="vertical-align:middle;">${notes.tag || 'NA'}</span></div>
-        <p style="font-size:13px;color:var(--text-secondary);line-height:1.6;margin-top:6px;">${notes.verdict || 'NA'}</p>
+        <div class="callout-title">Scout Verdict · <span class="badge badge-gold" style="vertical-align:middle;">${notes.tag || '—'}</span></div>
+        <p style="font-size:13px;color:var(--text-secondary);line-height:1.6;margin-top:6px;">${notes.verdict || '—'}</p>
       </div>
     `;
   };
@@ -624,7 +624,7 @@ function renderTransferGrid() {
                   <div class="progress-fill" style="width:${notes.fitScore == null ? 0 : notes.fitScore}%;background:var(--gold);"></div>
                 </div>
               </div>
-              <span class="badge badge-gold">${notes.tag || 'NA'}</span>
+              <span class="badge badge-gold">${notes.tag || '—'}</span>
             </div>
           ` : ''}
           <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border);">

@@ -264,6 +264,21 @@ function renderForm(formArray) {
 // Initialize everything
 applyStoredTheme();
 
+// Fill the nav badge with the season from the data file; keep it hidden if
+// the data isn't there, rather than showing a placeholder.
+async function initSeasonBadge() {
+  const badges = document.querySelectorAll('.nav-badge');
+  if (!badges.length) return;
+  try {
+    const res = await fetch('data/matches.json', { cache: 'no-cache' });
+    if (!res.ok) return;
+    const data = await res.json();
+    const season = typeof data?.season === 'string' ? data.season.trim() : '';
+    if (!season) return;
+    badges.forEach(b => { b.textContent = season; b.hidden = false; });
+  } catch (_) { /* leave the badge hidden */ }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initThemeToggle();
   setActiveNav();
@@ -273,6 +288,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initStatCounters();
   initProgressBars();
   initTooltips();
+
+  initSeasonBadge();
 
   // Init all tab containers
   document.querySelectorAll('[data-tabs]').forEach(initTabs);

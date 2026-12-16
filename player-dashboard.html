@@ -33,7 +33,7 @@
     <li><a href="contact.html" class="nav-link">Contact</a></li>
   </ul>
   <div class="nav-actions">
-    <span class="nav-badge">NA</span>
+    <span class="nav-badge" hidden></span>
     <button class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
   </div>
 </nav>
@@ -89,7 +89,7 @@
       <div class="chart-wrapper">
         <div class="chart-header">
           <span class="card-title">Season Statistics</span>
-          <span class="badge badge-gray">NA</span>
+          <span class="badge badge-gray">—</span>
         </div>
         <div class="chart-body p-0" id="player-stats-table" style="max-height:360px;overflow-y:auto;padding:0;"></div>
       </div>
@@ -218,14 +218,14 @@ function safeInt(value, fallback = 0) {
 }
 
 function displayNumber(value) {
-  return Number.isInteger(value) && value > 0 ? String(value) : "NA";
+  return Number.isInteger(value) && value > 0 ? String(value) : "";
 }
 
 function displayAge(value) {
-  return Number.isInteger(value) && value > 0 ? String(value) : "NA";
+  return Number.isInteger(value) && value > 0 ? String(value) : "";
 }
 
-function displayText(value, fallback = "N/A") {
+function displayText(value, fallback = "—") {
   const text = String(value || "").trim();
   if (!text || text.toLowerCase() === "unknown") return fallback;
   return text;
