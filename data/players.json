@@ -1,33 +1,33 @@
 {
   "schemaVersion": "2.0.0",
-  "generatedAt": "2026-12-17T04:46:41.342Z",
+  "generatedAt": "2026-12-17T17:41:46.932Z",
   "season": "2026/27",
   "sourceMeta": {
     "statuses": [
       {
         "provider": "fpl",
-        "fetchedAt": "2026-12-17T04:45:13.950Z",
+        "fetchedAt": "2026-12-17T17:40:19.664Z",
         "ok": true
       },
       {
         "provider": "footballData",
-        "fetchedAt": "2026-12-17T04:45:13.951Z",
+        "fetchedAt": "2026-12-17T17:40:19.665Z",
         "ok": true
       },
       {
         "provider": "fbref",
-        "fetchedAt": "2026-12-17T04:45:13.951Z",
+        "fetchedAt": "2026-12-17T17:40:19.665Z",
         "ok": false,
         "message": "FBref fetch failed: 403 Forbidden. Set FBREF_COOKIE in your environment to an active browser session cookie to bypass Cloudflare challenge."
       },
       {
         "provider": "apiFootball",
-        "fetchedAt": "2026-12-17T04:45:13.951Z",
+        "fetchedAt": "2026-12-17T17:40:19.665Z",
         "ok": true
       },
       {
         "provider": "understat",
-        "fetchedAt": "2026-12-17T04:45:14.007Z",
+        "fetchedAt": "2026-12-17T17:40:19.701Z",
         "ok": false,
         "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
       }
@@ -808,19 +808,6 @@
         "physical": 4,
         "vision": 12
       },
-      "form": []
-    },
-    {
-      "id": 302255,
-      "name": "Maalik Hashi",
-      "position": "UNK",
-      "number": null,
-      "nationality": "England",
-      "age": 18,
-      "image": null,
-      "club": "Arsenal",
-      "stats": {},
-      "radar": {},
       "form": []
     },
     {
