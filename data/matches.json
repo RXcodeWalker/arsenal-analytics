@@ -1,33 +1,33 @@
 {
   "schemaVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:53:28.694Z",
+  "generatedAt": "2026-12-21T04:07:20.464Z",
   "season": "2026/27",
   "sourceMeta": {
     "statuses": [
       {
         "provider": "fpl",
-        "fetchedAt": "2026-12-20T16:52:01.341Z",
+        "fetchedAt": "2026-12-21T04:05:53.179Z",
         "ok": true
       },
       {
         "provider": "footballData",
-        "fetchedAt": "2026-12-20T16:52:01.342Z",
+        "fetchedAt": "2026-12-21T04:05:53.179Z",
         "ok": true
       },
       {
         "provider": "fbref",
-        "fetchedAt": "2026-12-20T16:52:01.342Z",
+        "fetchedAt": "2026-12-21T04:05:53.179Z",
         "ok": false,
         "message": "FBref fetch failed: 403 Forbidden. Set FBREF_COOKIE in your environment to an active browser session cookie to bypass Cloudflare challenge."
       },
       {
         "provider": "apiFootball",
-        "fetchedAt": "2026-12-20T16:52:01.343Z",
+        "fetchedAt": "2026-12-21T04:05:53.179Z",
         "ok": true
       },
       {
         "provider": "understat",
-        "fetchedAt": "2026-12-20T16:52:01.398Z",
+        "fetchedAt": "2026-12-21T04:05:53.225Z",
         "ok": false,
         "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
       }
@@ -38,12 +38,12 @@
     "won": 11,
     "drawn": 4,
     "lost": 1,
-    "goalsFor": 26,
-    "goalsAgainst": 12,
+    "goalsFor": 28,
+    "goalsAgainst": 14,
     "points": 37,
     "position": 1,
     "cleanSheets": 9,
-    "xGFor": 27.29,
+    "xGFor": 28.4,
     "xGAgainst": 0,
     "avgPossession": 0,
     "ppda": 0,
@@ -69,6 +69,7 @@
       "D",
       "D",
       "L",
+      "W",
       "W"
     ],
     "monthlyXG": [
@@ -104,12 +105,30 @@
         "month": "Dec",
         "xGFor": 0,
         "xGAgainst": 0,
-        "goalsFor": 8,
-        "goalsAgainst": 7
+        "goalsFor": 11,
+        "goalsAgainst": 9
       }
     ]
   },
   "matches": [
+    {
+      "id": 560699,
+      "date": "2026-12-20",
+      "kickoffUtc": "2026-12-20T16:30:00Z",
+      "competition": "Premier League",
+      "matchweek": 16,
+      "venue": "Arsenal",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Man United",
+      "homeScore": 3,
+      "awayScore": 2,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
     {
       "id": 560688,
       "date": "2026-12-13",
