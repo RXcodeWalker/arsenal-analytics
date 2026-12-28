@@ -1,49 +1,49 @@
 {
   "schemaVersion": "2.0.0",
-  "generatedAt": "2026-12-27T17:49:47.921Z",
+  "generatedAt": "2026-12-28T04:56:00.706Z",
   "season": "2026/27",
   "sourceMeta": {
     "statuses": [
       {
         "provider": "fpl",
-        "fetchedAt": "2026-12-27T17:48:20.644Z",
+        "fetchedAt": "2026-12-28T04:54:33.426Z",
         "ok": true
       },
       {
         "provider": "footballData",
-        "fetchedAt": "2026-12-27T17:48:20.645Z",
+        "fetchedAt": "2026-12-28T04:54:33.427Z",
         "ok": true
       },
       {
         "provider": "fbref",
-        "fetchedAt": "2026-12-27T17:48:20.645Z",
+        "fetchedAt": "2026-12-28T04:54:33.427Z",
         "ok": false,
         "message": "FBref fetch failed: 403 Forbidden. Set FBREF_COOKIE in your environment to an active browser session cookie to bypass Cloudflare challenge."
       },
       {
         "provider": "apiFootball",
-        "fetchedAt": "2026-12-27T17:48:20.645Z",
+        "fetchedAt": "2026-12-28T04:54:33.427Z",
         "ok": true
       },
       {
         "provider": "understat",
-        "fetchedAt": "2026-12-27T17:48:20.685Z",
+        "fetchedAt": "2026-12-28T04:54:33.470Z",
         "ok": false,
         "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
       }
     ]
   },
   "seasonStats": {
-    "played": 16,
+    "played": 17,
     "won": 11,
-    "drawn": 4,
+    "drawn": 5,
     "lost": 1,
-    "goalsFor": 28,
-    "goalsAgainst": 14,
-    "points": 37,
+    "goalsFor": 29,
+    "goalsAgainst": 15,
+    "points": 38,
     "position": 1,
     "cleanSheets": 9,
-    "xGFor": 28.4,
+    "xGFor": 29.74,
     "xGAgainst": 0,
     "avgPossession": 0,
     "ppda": 0,
@@ -70,7 +70,8 @@
       "D",
       "L",
       "W",
-      "W"
+      "W",
+      "D"
     ],
     "monthlyXG": [
       {
@@ -105,12 +106,30 @@
         "month": "Dec",
         "xGFor": 0,
         "xGAgainst": 0,
-        "goalsFor": 11,
-        "goalsAgainst": 9
+        "goalsFor": 12,
+        "goalsAgainst": 10
       }
     ]
   },
   "matches": [
+    {
+      "id": 560704,
+      "date": "2026-12-27",
+      "kickoffUtc": "2026-12-27T19:00:00Z",
+      "competition": "Premier League",
+      "matchweek": 17,
+      "venue": "Crystal Palace",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 1,
+      "resultFromArsenalView": "D",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
     {
       "id": 560699,
       "date": "2026-12-20",
