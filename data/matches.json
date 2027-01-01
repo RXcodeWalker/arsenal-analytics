@@ -1,33 +1,33 @@
 {
   "schemaVersion": "2.0.0",
-  "generatedAt": "2027-01-01T05:32:24.831Z",
+  "generatedAt": "2027-01-01T19:29:53.726Z",
   "season": "2026/27",
   "sourceMeta": {
     "statuses": [
       {
         "provider": "fpl",
-        "fetchedAt": "2027-01-01T05:30:57.443Z",
+        "fetchedAt": "2027-01-01T19:28:26.349Z",
         "ok": true
       },
       {
         "provider": "footballData",
-        "fetchedAt": "2027-01-01T05:30:57.443Z",
+        "fetchedAt": "2027-01-01T19:28:26.349Z",
         "ok": true
       },
       {
         "provider": "fbref",
-        "fetchedAt": "2027-01-01T05:30:57.444Z",
+        "fetchedAt": "2027-01-01T19:28:26.350Z",
         "ok": false,
         "message": "FBref fetch failed: 403 Forbidden. Set FBREF_COOKIE in your environment to an active browser session cookie to bypass Cloudflare challenge."
       },
       {
         "provider": "apiFootball",
-        "fetchedAt": "2027-01-01T05:30:57.444Z",
+        "fetchedAt": "2027-01-01T19:28:26.350Z",
         "ok": true
       },
       {
         "provider": "understat",
-        "fetchedAt": "2027-01-01T05:30:57.499Z",
+        "fetchedAt": "2027-01-01T19:28:26.393Z",
         "ok": false,
         "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
       }
@@ -44,8 +44,8 @@
     "position": 1,
     "cleanSheets": 9,
     "xGFor": 32.81,
-    "xGAgainst": 3.68,
-    "avgPossession": 58.2,
+    "xGAgainst": 2.32,
+    "avgPossession": 61.33,
     "ppda": 0,
     "fieldTilt": 0,
     "form": [
@@ -105,8 +105,8 @@
       },
       {
         "month": "May",
-        "xGFor": 9.79,
-        "xGAgainst": 3.68,
+        "xGFor": 5,
+        "xGAgainst": 2.32,
         "goalsFor": 8,
         "goalsAgainst": 1
       },
@@ -917,73 +917,11 @@
       "homeScore": 1,
       "awayScore": 0,
       "resultFromArsenalView": "W",
-      "stats": {
-        "home": {
-          "shotsOnTarget": 2,
-          "shots": 13,
-          "fouls": 10,
-          "corners": 5,
-          "possession": 53,
-          "yellowCards": 1,
-          "redCards": 0,
-          "saves": 2,
-          "passes": 445,
-          "passAccuracy": 378,
-          "xG": 1.56
-        },
-        "away": {
-          "shotsOnTarget": 2,
-          "shots": 9,
-          "fouls": 13,
-          "corners": 2,
-          "possession": 47,
-          "yellowCards": 2,
-          "redCards": 0,
-          "saves": 1,
-          "passes": 386,
-          "passAccuracy": 320,
-          "xG": 0.99
-        }
-      },
-      "scorers": [
-        {
-          "player": "B. Saka",
-          "minute": 44,
-          "team": "Arsenal"
-        }
-      ],
+      "stats": {},
+      "scorers": [],
       "assists": [],
       "xgTimeline": [],
-      "keyMoments": [
-        {
-          "minute": -5,
-          "type": "card",
-          "team": "Arsenal",
-          "player": "Kepa Arrizabalaga",
-          "note": "Yellow Card"
-        },
-        {
-          "minute": 44,
-          "type": "goal",
-          "team": "Arsenal",
-          "player": "B. Saka",
-          "note": "Normal Goal"
-        },
-        {
-          "minute": 81,
-          "type": "card",
-          "team": "Atletico Madrid",
-          "player": "Marc Pubill",
-          "note": "Yellow Card"
-        },
-        {
-          "minute": 95,
-          "type": "card",
-          "team": "Atletico Madrid",
-          "player": "Koke",
-          "note": "Yellow Card"
-        }
-      ]
+      "keyMoments": []
     },
     {
       "id": 1379309,
@@ -1000,99 +938,11 @@
       "homeScore": 3,
       "awayScore": 0,
       "resultFromArsenalView": "W",
-      "stats": {
-        "home": {
-          "shotsOnTarget": 9,
-          "shots": 18,
-          "fouls": 7,
-          "corners": 3,
-          "possession": 54,
-          "yellowCards": 0,
-          "redCards": 0,
-          "saves": 1,
-          "passes": 511,
-          "passAccuracy": 453,
-          "xG": 3.23
-        },
-        "away": {
-          "shotsOnTarget": 1,
-          "shots": 10,
-          "fouls": 12,
-          "corners": 4,
-          "possession": 46,
-          "yellowCards": 1,
-          "redCards": 0,
-          "saves": 6,
-          "passes": 433,
-          "passAccuracy": 359,
-          "xG": 0.37
-        }
-      },
-      "scorers": [
-        {
-          "player": "V. Gyokeres",
-          "minute": 9,
-          "team": "Arsenal"
-        },
-        {
-          "player": "B. Saka",
-          "minute": 40,
-          "team": "Arsenal"
-        },
-        {
-          "player": "V. Gyokeres",
-          "minute": 45,
-          "team": "Arsenal"
-        }
-      ],
-      "assists": [
-        {
-          "player": "B. Saka",
-          "minute": 9,
-          "team": "Arsenal"
-        },
-        {
-          "player": "V. Gyokeres",
-          "minute": 40,
-          "team": "Arsenal"
-        },
-        {
-          "player": "L. Trossard",
-          "minute": 45,
-          "team": "Arsenal"
-        }
-      ],
+      "stats": {},
+      "scorers": [],
+      "assists": [],
       "xgTimeline": [],
-      "keyMoments": [
-        {
-          "minute": 9,
-          "type": "goal",
-          "team": "Arsenal",
-          "player": "V. Gyokeres",
-          "note": "Normal Goal"
-        },
-        {
-          "minute": 23,
-          "type": "card",
-          "team": "Fulham",
-          "player": "Saša Lukić",
-          "note": "Yellow Card"
-        },
-        {
-          "minute": 40,
-          "type": "goal",
-          "team": "Arsenal",
-          "player": "B. Saka",
-          "note": "Normal Goal"
-        },
-        {
-          "minute": 45,
-          "type": "goal",
-          "team": "Arsenal",
-          "player": "V. Gyokeres",
-          "note": "Normal Goal"
-        }
-      ]
+      "keyMoments": []
     },
     {
       "id": 1540842,
