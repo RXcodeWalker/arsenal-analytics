@@ -1,33 +1,33 @@
 {
   "schemaVersion": "2.0.0",
-  "generatedAt": "2026-12-31T19:33:37.547Z",
+  "generatedAt": "2027-01-01T05:32:24.831Z",
   "season": "2026/27",
   "sourceMeta": {
     "statuses": [
       {
         "provider": "fpl",
-        "fetchedAt": "2026-12-31T19:32:10.186Z",
+        "fetchedAt": "2027-01-01T05:30:57.443Z",
         "ok": true
       },
       {
         "provider": "footballData",
-        "fetchedAt": "2026-12-31T19:32:10.187Z",
+        "fetchedAt": "2027-01-01T05:30:57.443Z",
         "ok": true
       },
       {
         "provider": "fbref",
-        "fetchedAt": "2026-12-31T19:32:10.187Z",
+        "fetchedAt": "2027-01-01T05:30:57.444Z",
         "ok": false,
         "message": "FBref fetch failed: 403 Forbidden. Set FBREF_COOKIE in your environment to an active browser session cookie to bypass Cloudflare challenge."
       },
       {
         "provider": "apiFootball",
-        "fetchedAt": "2026-12-31T19:32:10.187Z",
+        "fetchedAt": "2027-01-01T05:30:57.444Z",
         "ok": true
       },
       {
         "provider": "understat",
-        "fetchedAt": "2026-12-31T19:32:10.227Z",
+        "fetchedAt": "2027-01-01T05:30:57.499Z",
         "ok": false,
         "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
       }
@@ -44,8 +44,8 @@
     "position": 1,
     "cleanSheets": 9,
     "xGFor": 32.81,
-    "xGAgainst": 0,
-    "avgPossession": 0,
+    "xGAgainst": 3.68,
+    "avgPossession": 58.2,
     "ppda": 0,
     "fieldTilt": 0,
     "form": [
@@ -75,6 +75,41 @@
       "W"
     ],
     "monthlyXG": [
+      {
+        "month": "Jan",
+        "xGFor": 0,
+        "xGAgainst": 0,
+        "goalsFor": 9,
+        "goalsAgainst": 5
+      },
+      {
+        "month": "Feb",
+        "xGFor": 0,
+        "xGAgainst": 0,
+        "goalsFor": 15,
+        "goalsAgainst": 4
+      },
+      {
+        "month": "Mar",
+        "xGFor": 0,
+        "xGAgainst": 0,
+        "goalsFor": 10,
+        "goalsAgainst": 5
+      },
+      {
+        "month": "Apr",
+        "xGFor": 0,
+        "xGAgainst": 0,
+        "goalsFor": 6,
+        "goalsAgainst": 7
+      },
+      {
+        "month": "May",
+        "xGFor": 9.79,
+        "xGAgainst": 3.68,
+        "goalsFor": 8,
+        "goalsAgainst": 1
+      },
       {
         "month": "Aug",
         "xGFor": 0,
@@ -539,6 +574,1003 @@
       "homeScore": 3,
       "awayScore": 0,
       "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1379341,
+      "externalIds": {
+        "apiFootball": 1379341
+      },
+      "date": "2026-05-24",
+      "kickoffUtc": "2026-05-24T15:00:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 38,
+      "venue": "Selhurst Park",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 2,
+      "resultFromArsenalView": "W",
+      "stats": {
+        "home": {
+          "shotsOnTarget": 3,
+          "shots": 8,
+          "fouls": 9,
+          "corners": 3,
+          "possession": 40,
+          "yellowCards": 0,
+          "redCards": 0,
+          "saves": 5,
+          "passes": 328,
+          "passAccuracy": 261,
+          "xG": 0.98
+        },
+        "away": {
+          "shotsOnTarget": 7,
+          "shots": 17,
+          "fouls": 12,
+          "corners": 4,
+          "possession": 60,
+          "yellowCards": 1,
+          "redCards": 0,
+          "saves": 2,
+          "passes": 518,
+          "passAccuracy": 460,
+          "xG": 2.53
+        }
+      },
+      "scorers": [
+        {
+          "player": "Gabriel Jesus",
+          "minute": 42,
+          "team": "Arsenal"
+        },
+        {
+          "player": "N. Madueke",
+          "minute": 48,
+          "team": "Arsenal"
+        },
+        {
+          "player": "J. Mateta",
+          "minute": 89,
+          "team": "Crystal Palace"
+        }
+      ],
+      "assists": [
+        {
+          "player": "G. Martinelli",
+          "minute": 42,
+          "team": "Arsenal"
+        },
+        {
+          "player": "K. Havertz",
+          "minute": 48,
+          "team": "Arsenal"
+        },
+        {
+          "player": "Y. Pino",
+          "minute": 89,
+          "team": "Crystal Palace"
+        }
+      ],
+      "xgTimeline": [],
+      "keyMoments": [
+        {
+          "minute": 42,
+          "type": "goal",
+          "team": "Arsenal",
+          "player": "Gabriel Jesus",
+          "note": "Normal Goal"
+        },
+        {
+          "minute": 48,
+          "type": "goal",
+          "team": "Arsenal",
+          "player": "N. Madueke",
+          "note": "Normal Goal"
+        },
+        {
+          "minute": 74,
+          "type": "card",
+          "team": "Arsenal",
+          "player": "Gabriel Jesus",
+          "note": "Yellow Card"
+        },
+        {
+          "minute": 89,
+          "type": "goal",
+          "team": "Crystal Palace",
+          "player": "J. Mateta",
+          "note": "Normal Goal"
+        }
+      ]
+    },
+    {
+      "id": 1379329,
+      "externalIds": {
+        "apiFootball": 1379329
+      },
+      "date": "2026-05-18",
+      "kickoffUtc": "2026-05-18T19:00:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 37,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Burnley",
+      "homeScore": 1,
+      "awayScore": 0,
+      "resultFromArsenalView": "W",
+      "stats": {
+        "home": {
+          "shotsOnTarget": 3,
+          "shots": 13,
+          "fouls": 7,
+          "corners": 3,
+          "possession": 60,
+          "yellowCards": 1,
+          "redCards": 0,
+          "saves": 0,
+          "passes": 513,
+          "passAccuracy": 444,
+          "xG": 1.29
+        },
+        "away": {
+          "shotsOnTarget": 0,
+          "shots": 5,
+          "fouls": 16,
+          "corners": 3,
+          "possession": 40,
+          "yellowCards": 3,
+          "redCards": 0,
+          "saves": 2,
+          "passes": 336,
+          "passAccuracy": 266,
+          "xG": 0.19
+        }
+      },
+      "scorers": [
+        {
+          "player": "K. Havertz",
+          "minute": 37,
+          "team": "Arsenal"
+        }
+      ],
+      "assists": [
+        {
+          "player": "B. Saka",
+          "minute": 37,
+          "team": "Arsenal"
+        }
+      ],
+      "xgTimeline": [],
+      "keyMoments": [
+        {
+          "minute": 28,
+          "type": "card",
+          "team": "Burnley",
+          "player": "Hannibal Mejbri",
+          "note": "Yellow Card"
+        },
+        {
+          "minute": 37,
+          "type": "goal",
+          "team": "Arsenal",
+          "player": "K. Havertz",
+          "note": "Normal Goal"
+        },
+        {
+          "minute": 67,
+          "type": "card",
+          "team": "Arsenal",
+          "player": "Kai Havertz",
+          "note": "Yellow Card"
+        },
+        {
+          "minute": 91,
+          "type": "card",
+          "team": "Burnley",
+          "player": "Zian Flemming",
+          "note": "Yellow Card"
+        },
+        {
+          "minute": 94,
+          "type": "card",
+          "team": "Burnley",
+          "player": "Lucas Pires",
+          "note": "Yellow Card"
+        }
+      ]
+    },
+    {
+      "id": 1379328,
+      "externalIds": {
+        "apiFootball": 1379328
+      },
+      "date": "2026-05-10",
+      "kickoffUtc": "2026-05-10T15:30:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 36,
+      "venue": "London Stadium",
+      "homeTeam": "West Ham",
+      "awayTeam": "Arsenal",
+      "homeScore": 0,
+      "awayScore": 1,
+      "resultFromArsenalView": "W",
+      "stats": {
+        "home": {
+          "shotsOnTarget": 3,
+          "shots": 9,
+          "fouls": 14,
+          "corners": 4,
+          "possession": 36,
+          "yellowCards": 3,
+          "redCards": 0,
+          "saves": 1,
+          "passes": 283,
+          "passAccuracy": 187,
+          "xG": 1.15
+        },
+        "away": {
+          "shotsOnTarget": 4,
+          "shots": 15,
+          "fouls": 12,
+          "corners": 3,
+          "possession": 64,
+          "yellowCards": 4,
+          "redCards": 0,
+          "saves": 3,
+          "passes": 500,
+          "passAccuracy": 416,
+          "xG": 1.18
+        }
+      },
+      "scorers": [
+        {
+          "player": "L. Trossard",
+          "minute": 83,
+          "team": "Arsenal"
+        }
+      ],
+      "assists": [
+        {
+          "player": "M. Odegaard",
+          "minute": 83,
+          "team": "Arsenal"
+        }
+      ],
+      "xgTimeline": [],
+      "keyMoments": [
+        {
+          "minute": 34,
+          "type": "card",
+          "team": "West Ham",
+          "player": "Valentín Castellanos",
+          "note": "Yellow Card"
+        },
+        {
+          "minute": 38,
+          "type": "card",
+          "team": "West Ham",
+          "player": "Crysencio Summerville",
+          "note": "Yellow Card"
+        },
+        {
+          "minute": 68,
+          "type": "card",
+          "team": "West Ham",
+          "player": "Jean-Clair Todibo",
+          "note": "Yellow Card"
+        },
+        {
+          "minute": 77,
+          "type": "card",
+          "team": "Arsenal",
+          "player": "Bukayo Saka",
+          "note": "Yellow Card"
+        },
+        {
+          "minute": 79,
+          "type": "card",
+          "team": "Arsenal",
+          "player": "Cristhian Mosquera",
+          "note": "Yellow Card"
+        },
+        {
+          "minute": 83,
+          "type": "goal",
+          "team": "Arsenal",
+          "player": "L. Trossard",
+          "note": "Normal Goal"
+        },
+        {
+          "minute": 89,
+          "type": "card",
+          "team": "Arsenal",
+          "player": "William Saliba",
+          "note": "Yellow Card"
+        },
+        {
+          "minute": 91,
+          "type": "card",
+          "team": "Arsenal",
+          "player": "Leandro Trossard",
+          "note": "Yellow Card"
+        }
+      ]
+    },
+    {
+      "id": 1540843,
+      "externalIds": {
+        "apiFootball": 1540843
+      },
+      "date": "2026-05-05",
+      "kickoffUtc": "2026-05-05T19:00:00+00:00",
+      "competition": "UEFA Champions League",
+      "matchweek": 0,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Atletico Madrid",
+      "homeScore": 1,
+      "awayScore": 0,
+      "resultFromArsenalView": "W",
+      "stats": {
+        "home": {
+          "shotsOnTarget": 2,
+          "shots": 13,
+          "fouls": 10,
+          "corners": 5,
+          "possession": 53,
+          "yellowCards": 1,
+          "redCards": 0,
+          "saves": 2,
+          "passes": 445,
+          "passAccuracy": 378,
+          "xG": 1.56
+        },
+        "away": {
+          "shotsOnTarget": 2,
+          "shots": 9,
+          "fouls": 13,
+          "corners": 2,
+          "possession": 47,
+          "yellowCards": 2,
+          "redCards": 0,
+          "saves": 1,
+          "passes": 386,
+          "passAccuracy": 320,
+          "xG": 0.99
+        }
+      },
+      "scorers": [
+        {
+          "player": "B. Saka",
+          "minute": 44,
+          "team": "Arsenal"
+        }
+      ],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": [
+        {
+          "minute": -5,
+          "type": "card",
+          "team": "Arsenal",
+          "player": "Kepa Arrizabalaga",
+          "note": "Yellow Card"
+        },
+        {
+          "minute": 44,
+          "type": "goal",
+          "team": "Arsenal",
+          "player": "B. Saka",
+          "note": "Normal Goal"
+        },
+        {
+          "minute": 81,
+          "type": "card",
+          "team": "Atletico Madrid",
+          "player": "Marc Pubill",
+          "note": "Yellow Card"
+        },
+        {
+          "minute": 95,
+          "type": "card",
+          "team": "Atletico Madrid",
+          "player": "Koke",
+          "note": "Yellow Card"
+        }
+      ]
+    },
+    {
+      "id": 1379309,
+      "externalIds": {
+        "apiFootball": 1379309
+      },
+      "date": "2026-05-02",
+      "kickoffUtc": "2026-05-02T16:30:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 35,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Fulham",
+      "homeScore": 3,
+      "awayScore": 0,
+      "resultFromArsenalView": "W",
+      "stats": {
+        "home": {
+          "shotsOnTarget": 9,
+          "shots": 18,
+          "fouls": 7,
+          "corners": 3,
+          "possession": 54,
+          "yellowCards": 0,
+          "redCards": 0,
+          "saves": 1,
+          "passes": 511,
+          "passAccuracy": 453,
+          "xG": 3.23
+        },
+        "away": {
+          "shotsOnTarget": 1,
+          "shots": 10,
+          "fouls": 12,
+          "corners": 4,
+          "possession": 46,
+          "yellowCards": 1,
+          "redCards": 0,
+          "saves": 6,
+          "passes": 433,
+          "passAccuracy": 359,
+          "xG": 0.37
+        }
+      },
+      "scorers": [
+        {
+          "player": "V. Gyokeres",
+          "minute": 9,
+          "team": "Arsenal"
+        },
+        {
+          "player": "B. Saka",
+          "minute": 40,
+          "team": "Arsenal"
+        },
+        {
+          "player": "V. Gyokeres",
+          "minute": 45,
+          "team": "Arsenal"
+        }
+      ],
+      "assists": [
+        {
+          "player": "B. Saka",
+          "minute": 9,
+          "team": "Arsenal"
+        },
+        {
+          "player": "V. Gyokeres",
+          "minute": 40,
+          "team": "Arsenal"
+        },
+        {
+          "player": "L. Trossard",
+          "minute": 45,
+          "team": "Arsenal"
+        }
+      ],
+      "xgTimeline": [],
+      "keyMoments": [
+        {
+          "minute": 9,
+          "type": "goal",
+          "team": "Arsenal",
+          "player": "V. Gyokeres",
+          "note": "Normal Goal"
+        },
+        {
+          "minute": 23,
+          "type": "card",
+          "team": "Fulham",
+          "player": "Saša Lukić",
+          "note": "Yellow Card"
+        },
+        {
+          "minute": 40,
+          "type": "goal",
+          "team": "Arsenal",
+          "player": "B. Saka",
+          "note": "Normal Goal"
+        },
+        {
+          "minute": 45,
+          "type": "goal",
+          "team": "Arsenal",
+          "player": "V. Gyokeres",
+          "note": "Normal Goal"
+        }
+      ]
+    },
+    {
+      "id": 1540842,
+      "externalIds": {
+        "apiFootball": 1540842
+      },
+      "date": "2026-04-29",
+      "kickoffUtc": "2026-04-29T19:00:00+00:00",
+      "competition": "UEFA Champions League",
+      "matchweek": 0,
+      "venue": "Metropolitano Stadium",
+      "homeTeam": "Atletico Madrid",
+      "awayTeam": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 1,
+      "resultFromArsenalView": "D",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1379299,
+      "externalIds": {
+        "apiFootball": 1379299
+      },
+      "date": "2026-04-25",
+      "kickoffUtc": "2026-04-25T16:30:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 34,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Newcastle",
+      "homeScore": 1,
+      "awayScore": 0,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1379295,
+      "externalIds": {
+        "apiFootball": 1379295
+      },
+      "date": "2026-04-19",
+      "kickoffUtc": "2026-04-19T15:30:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 33,
+      "venue": "Etihad Stadium",
+      "homeTeam": "Man City",
+      "awayTeam": "Arsenal",
+      "homeScore": 2,
+      "awayScore": 1,
+      "resultFromArsenalView": "L",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1534571,
+      "externalIds": {
+        "apiFootball": 1534571
+      },
+      "date": "2026-04-15",
+      "kickoffUtc": "2026-04-15T19:00:00+00:00",
+      "competition": "UEFA Champions League",
+      "matchweek": 0,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Sporting CP",
+      "homeScore": 0,
+      "awayScore": 0,
+      "resultFromArsenalView": "D",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1379279,
+      "externalIds": {
+        "apiFootball": 1379279
+      },
+      "date": "2026-04-11",
+      "kickoffUtc": "2026-04-11T11:30:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 32,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Bournemouth",
+      "homeScore": 1,
+      "awayScore": 2,
+      "resultFromArsenalView": "L",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1534570,
+      "externalIds": {
+        "apiFootball": 1534570
+      },
+      "date": "2026-04-07",
+      "kickoffUtc": "2026-04-07T19:00:00+00:00",
+      "competition": "UEFA Champions League",
+      "matchweek": 0,
+      "venue": "Estádio José Alvalade",
+      "homeTeam": "Sporting CP",
+      "awayTeam": "Arsenal",
+      "homeScore": 0,
+      "awayScore": 1,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1531572,
+      "externalIds": {
+        "apiFootball": 1531572
+      },
+      "date": "2026-04-04",
+      "kickoffUtc": "2026-04-04T19:00:00+00:00",
+      "competition": "FA Cup",
+      "matchweek": 0,
+      "venue": "St. Mary's Stadium",
+      "homeTeam": "Southampton",
+      "awayTeam": "Arsenal",
+      "homeScore": 2,
+      "awayScore": 1,
+      "resultFromArsenalView": "L",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1518728,
+      "externalIds": {
+        "apiFootball": 1518728
+      },
+      "date": "2026-03-22",
+      "kickoffUtc": "2026-03-22T16:30:00+00:00",
+      "competition": "League Cup",
+      "matchweek": 0,
+      "venue": "Wembley Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Man City",
+      "homeScore": 0,
+      "awayScore": 2,
+      "resultFromArsenalView": "L",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1528330,
+      "externalIds": {
+        "apiFootball": 1528330
+      },
+      "date": "2026-03-17",
+      "kickoffUtc": "2026-03-17T20:00:00+00:00",
+      "competition": "UEFA Champions League",
+      "matchweek": 16,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Bayer Leverkusen",
+      "homeScore": 2,
+      "awayScore": 0,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1379259,
+      "externalIds": {
+        "apiFootball": 1379259
+      },
+      "date": "2026-03-14",
+      "kickoffUtc": "2026-03-14T17:30:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 30,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Everton",
+      "homeScore": 2,
+      "awayScore": 0,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1528322,
+      "externalIds": {
+        "apiFootball": 1528322
+      },
+      "date": "2026-03-11",
+      "kickoffUtc": "2026-03-11T17:45:00+00:00",
+      "competition": "UEFA Champions League",
+      "matchweek": 16,
+      "venue": "BayArena",
+      "homeTeam": "Bayer Leverkusen",
+      "awayTeam": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 1,
+      "resultFromArsenalView": "D",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1523412,
+      "externalIds": {
+        "apiFootball": 1523412
+      },
+      "date": "2026-03-07",
+      "kickoffUtc": "2026-03-07T12:15:00+00:00",
+      "competition": "FA Cup",
+      "matchweek": 16,
+      "venue": "One Call Stadium",
+      "homeTeam": "Mansfield Town",
+      "awayTeam": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 2,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1379251,
+      "externalIds": {
+        "apiFootball": 1379251
+      },
+      "date": "2026-03-04",
+      "kickoffUtc": "2026-03-04T19:30:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 29,
+      "venue": "Amex Stadium",
+      "homeTeam": "Brighton",
+      "awayTeam": "Arsenal",
+      "homeScore": 0,
+      "awayScore": 1,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1379239,
+      "externalIds": {
+        "apiFootball": 1379239
+      },
+      "date": "2026-03-01",
+      "kickoffUtc": "2026-03-01T16:30:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 28,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Chelsea",
+      "homeScore": 2,
+      "awayScore": 1,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1379237,
+      "externalIds": {
+        "apiFootball": 1379237
+      },
+      "date": "2026-02-22",
+      "kickoffUtc": "2026-02-22T16:30:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 27,
+      "venue": "Tottenham Hotspur Stadium",
+      "homeTeam": "Tottenham",
+      "awayTeam": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 4,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1379278,
+      "externalIds": {
+        "apiFootball": 1379278
+      },
+      "date": "2026-02-18",
+      "kickoffUtc": "2026-02-18T20:00:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 31,
+      "venue": "Molineux Stadium",
+      "homeTeam": "Wolves",
+      "awayTeam": "Arsenal",
+      "homeScore": 2,
+      "awayScore": 2,
+      "resultFromArsenalView": "D",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1506251,
+      "externalIds": {
+        "apiFootball": 1506251
+      },
+      "date": "2026-02-15",
+      "kickoffUtc": "2026-02-15T16:30:00+00:00",
+      "competition": "FA Cup",
+      "matchweek": 32,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Wigan",
+      "homeScore": 4,
+      "awayScore": 0,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1379220,
+      "externalIds": {
+        "apiFootball": 1379220
+      },
+      "date": "2026-02-12",
+      "kickoffUtc": "2026-02-12T20:00:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 26,
+      "venue": "Brentford Community Stadium",
+      "homeTeam": "Brentford",
+      "awayTeam": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 1,
+      "resultFromArsenalView": "D",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1379209,
+      "externalIds": {
+        "apiFootball": 1379209
+      },
+      "date": "2026-02-07",
+      "kickoffUtc": "2026-02-07T15:00:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 25,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Sunderland",
+      "homeScore": 3,
+      "awayScore": 0,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1498260,
+      "externalIds": {
+        "apiFootball": 1498260
+      },
+      "date": "2026-02-03",
+      "kickoffUtc": "2026-02-03T20:00:00+00:00",
+      "competition": "League Cup",
+      "matchweek": 0,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Chelsea",
+      "homeScore": 1,
+      "awayScore": 0,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1379202,
+      "externalIds": {
+        "apiFootball": 1379202
+      },
+      "date": "2026-01-31",
+      "kickoffUtc": "2026-01-31T15:00:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 24,
+      "venue": "Elland Road",
+      "homeTeam": "Leeds",
+      "awayTeam": "Arsenal",
+      "homeScore": 0,
+      "awayScore": 4,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1451159,
+      "externalIds": {
+        "apiFootball": 1451159
+      },
+      "date": "2026-01-28",
+      "kickoffUtc": "2026-01-28T20:00:00+00:00",
+      "competition": "UEFA Champions League",
+      "matchweek": 8,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Kairat Almaty",
+      "homeScore": 3,
+      "awayScore": 2,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
+    {
+      "id": 1379189,
+      "externalIds": {
+        "apiFootball": 1379189
+      },
+      "date": "2026-01-25",
+      "kickoffUtc": "2026-01-25T16:30:00+00:00",
+      "competition": "Premier League",
+      "matchweek": 23,
+      "venue": "Emirates Stadium",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Man United",
+      "homeScore": 2,
+      "awayScore": 3,
+      "resultFromArsenalView": "L",
       "stats": {},
       "scorers": [],
       "assists": [],
