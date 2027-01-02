@@ -1,49 +1,49 @@
 {
   "schemaVersion": "2.0.0",
-  "generatedAt": "2027-01-02T04:58:34.561Z",
+  "generatedAt": "2027-01-02T17:56:05.564Z",
   "season": "2026/27",
   "sourceMeta": {
     "statuses": [
       {
         "provider": "fpl",
-        "fetchedAt": "2027-01-02T04:57:07.158Z",
+        "fetchedAt": "2027-01-02T17:54:38.354Z",
         "ok": true
       },
       {
         "provider": "footballData",
-        "fetchedAt": "2027-01-02T04:57:07.160Z",
+        "fetchedAt": "2027-01-02T17:54:38.355Z",
         "ok": true
       },
       {
         "provider": "fbref",
-        "fetchedAt": "2027-01-02T04:57:07.161Z",
+        "fetchedAt": "2027-01-02T17:54:38.355Z",
         "ok": false,
         "message": "FBref fetch failed: 403 Forbidden. Set FBREF_COOKIE in your environment to an active browser session cookie to bypass Cloudflare challenge."
       },
       {
         "provider": "apiFootball",
-        "fetchedAt": "2027-01-02T04:57:07.161Z",
+        "fetchedAt": "2027-01-02T17:54:38.355Z",
         "ok": true
       },
       {
         "provider": "understat",
-        "fetchedAt": "2027-01-02T04:57:07.218Z",
+        "fetchedAt": "2027-01-02T17:54:38.411Z",
         "ok": false,
         "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
       }
     ]
   },
   "seasonStats": {
-    "played": 18,
-    "won": 12,
+    "played": 19,
+    "won": 13,
     "drawn": 5,
     "lost": 1,
-    "goalsFor": 31,
+    "goalsFor": 33,
     "goalsAgainst": 16,
-    "points": 41,
+    "points": 44,
     "position": 1,
-    "cleanSheets": 9,
-    "xGFor": 32.81,
+    "cleanSheets": 10,
+    "xGFor": 34.3,
     "xGAgainst": 2.32,
     "avgPossession": 61.33,
     "ppda": 0,
@@ -72,6 +72,7 @@
       "W",
       "W",
       "D",
+      "W",
       "W"
     ],
     "monthlyXG": [
@@ -79,7 +80,7 @@
         "month": "Jan",
         "xGFor": 0,
         "xGAgainst": 0,
-        "goalsFor": 9,
+        "goalsFor": 11,
         "goalsAgainst": 5
       },
       {
@@ -148,6 +149,24 @@
     ]
   },
   "matches": [
+    {
+      "id": 560725,
+      "date": "2027-01-02",
+      "kickoffUtc": "2027-01-02T15:00:00Z",
+      "competition": "Premier League",
+      "matchweek": 19,
+      "venue": "Arsenal",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Ipswich",
+      "homeScore": 2,
+      "awayScore": 0,
+      "resultFromArsenalView": "W",
+      "stats": {},
+      "scorers": [],
+      "assists": [],
+      "xgTimeline": [],
+      "keyMoments": []
+    },
     {
       "id": 560712,
       "date": "2026-12-30",
